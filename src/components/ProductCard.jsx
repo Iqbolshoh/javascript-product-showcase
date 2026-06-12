@@ -1,3 +1,4 @@
+import { Star } from "lucide-react";
 import { useState } from "react";
 
 export default function ProductCard({ product }) {
@@ -5,15 +6,14 @@ export default function ProductCard({ product }) {
 
   const handleMove = (e) => {
     const rect = e.currentTarget.getBoundingClientRect();
-
     const x = e.clientX - rect.left;
     const y = e.clientY - rect.top;
 
-    const rotateX = (y / rect.height - 0.5) * -18;
-    const rotateY = (x / rect.width - 0.5) * 18;
+    const rotateX = (y / rect.height - 0.5) * -15;
+    const rotateY = (x / rect.width - 0.5) * 15;
 
     setStyle({
-      transform: `rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale(1.03)`,
+      transform: `rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale(1.02)`,
     });
   };
 
@@ -23,30 +23,38 @@ export default function ProductCard({ product }) {
         onMouseMove={handleMove}
         onMouseLeave={() => setStyle({ transform: "rotateX(0) rotateY(0)" })}
         style={style}
-        className="transition-all duration-200 bg-[#0b0f19] border border-white/10 rounded-2xl p-5 shadow-2xl hover:shadow-cyan-500/20"
+        className="transition-all duration-200 bg-[#0b0f19] border border-white/10 rounded-2xl p-5 shadow-xl hover:shadow-cyan-500/20"
       >
+        
         <img
           src={product.img}
           className="h-52 w-full object-cover rounded-xl mb-4"
         />
 
-        <div className="space-y-2">
-          <h2 className="text-white text-xl font-bold">{product.name}</h2>
-          <p className="text-gray-400 text-sm">{product.desc}</p>
+        <h2 className="text-white text-lg font-bold">
+          {product.name}
+        </h2>
 
-          <div className="flex justify-between text-sm text-gray-300">
-            <span>⭐ {product.rating}</span>
-            <span>{product.category}</span>
-          </div>
+        <p className="text-gray-400 text-sm mt-1">
+          {product.desc}
+        </p>
 
-          <div className="text-cyan-400 font-bold text-lg">
-            {product.price}
-          </div>
-
-          <button className="w-full mt-3 py-2 bg-cyan-500 hover:bg-cyan-400 text-black font-bold rounded-xl">
-            Buy Now
-          </button>
+        <div className="flex justify-between items-center mt-3 text-sm text-gray-300">
+          <span className="flex items-center gap-1">
+            <Star size={16} className="text-yellow-400" />
+            {product.rating}
+          </span>
+          <span>{product.category}</span>
         </div>
+
+        <div className="text-cyan-400 font-bold mt-3 text-lg">
+          {product.price}
+        </div>
+
+        <button className="mt-4 w-full py-2 bg-cyan-500 hover:bg-cyan-400 text-black font-bold rounded-xl">
+          Buy Now
+        </button>
+
       </div>
     </div>
   );
