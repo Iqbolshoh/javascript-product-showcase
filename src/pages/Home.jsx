@@ -1,0 +1,25 @@
+import { products } from "../data/products";
+import ProductCard from "../components/ProductCard";
+
+export default function Home() {
+  return (
+    <div className="text-white px-10 py-10">
+      <h1 className="text-5xl font-bold text-cyan-400">
+        🧊 3D Product Universe
+      </h1>
+
+      <p className="text-gray-400 mt-3 max-w-xl">
+        Explore premium 3D product cards with interactive motion effects and
+        modern UI design.
+      </p>
+
+      <h2 className="mt-10 text-xl font-semibold">🔥 Featured Products</h2>
+
+      <div className="grid md:grid-cols-3 gap-8 mt-6">
+        {products.map((p) => (
+          <ProductCard key={p.id} product={p} />
+        ))}
+      </div>
+    </div>
+  );
+}

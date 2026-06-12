@@ -1,0 +1,53 @@
+import { useState } from "react";
+
+export default function ProductCard({ product }) {
+  const [style, setStyle] = useState({});
+
+  const handleMove = (e) => {
+    const rect = e.currentTarget.getBoundingClientRect();
+
+    const x = e.clientX - rect.left;
+    const y = e.clientY - rect.top;
+
+    const rotateX = (y / rect.height - 0.5) * -18;
+    const rotateY = (x / rect.width - 0.5) * 18;
+
+    setStyle({
+      transform: `rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale(1.03)`,
+    });
+  };
+
+  return (
+    <div className="perspective-[1200px]">
+      <div
+        onMouseMove={handleMove}
+        onMouseLeave={() => setStyle({ transform: "rotateX(0) rotateY(0)" })}
+        style={style}
+        className="transition-all duration-200 bg-[#0b0f19] border border-white/10 rounded-2xl p-5 shadow-2xl hover:shadow-cyan-500/20"
+      >
+        <img
+          src={product.img}
+          className="h-52 w-full object-cover rounded-xl mb-4"
+        />
+
+        <div className="space-y-2">
+          <h2 className="text-white text-xl font-bold">{product.name}</h2>
+          <p className="text-gray-400 text-sm">{product.desc}</p>
+
+          <div className="flex justify-between text-sm text-gray-300">
+            <span>⭐ {product.rating}</span>
+            <span>{product.category}</span>
+          </div>
+
+          <div className="text-cyan-400 font-bold text-lg">
+            {product.price}
+          </div>
+
+          <button className="w-full mt-3 py-2 bg-cyan-500 hover:bg-cyan-400 text-black font-bold rounded-xl">
+            Buy Now
+          </button>
+        </div>
+      </div>
+    </div>
+  );
+}
