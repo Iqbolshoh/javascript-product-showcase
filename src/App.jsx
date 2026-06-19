@@ -15,7 +15,8 @@ export default function App() {
           <Route path="/products" element={<Products />} />
           <Route path="/about" element={<About />} />
         </Routes>
-        <Footer/>
+
+        <Footer />
       </div>
     </BrowserRouter>
   );
