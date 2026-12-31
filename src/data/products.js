@@ -24,6 +24,6 @@ export const products = [
     category: "Headphones",
     rating: 4.7,
     desc: "Industry-leading noise cancellation with deep bass sound.",
-    img: "https://images.unsplash.com/photo-1518441902117-f0a2d7e6c1f6?auto=format&fit=crop&w=1000&q=80",
+    img: "https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?auto=format&fit=crop&w=1000&q=80",
   },
 ];
