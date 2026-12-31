@@ -8,7 +8,7 @@
 ![React Router](https://img.shields.io/badge/React_Router-7-CA4245?logo=reactrouter&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
-![3D Shop home page](screenshots/01-home-desktop.png)
+![3D Shop home page](screenshots/01-home-desktop.webp)
 
 ## 📑 Table of Contents
 
@@ -37,25 +37,25 @@
 
 | Home | 3D tilt on hover |
 |---|---|
-| ![Home](screenshots/02-home-full.png) | ![Card tilt](screenshots/03-card-tilt.png) |
+| ![Home](screenshots/02-home-full.webp) | ![Card tilt](screenshots/03-card-tilt.webp) |
 
 | Products | Products, tilted card |
 |---|---|
-| ![Products](screenshots/04-products-desktop.png) | ![Products tilt](screenshots/05-products-tilt.png) |
+| ![Products](screenshots/04-products-desktop.webp) | ![Products tilt](screenshots/05-products-tilt.webp) |
 
 | About | Footer |
 |---|---|
-| ![About](screenshots/06-about-desktop.png) | ![Footer](screenshots/07-footer.png) |
+| ![About](screenshots/06-about-desktop.webp) | ![Footer](screenshots/07-footer.webp) |
 
 | 404 page | Tablet (820 px) |
 |---|---|
-| ![Not found](screenshots/08-not-found.png) | ![Tablet](screenshots/13-home-tablet.png) |
+| ![Not found](screenshots/08-not-found.webp) | ![Tablet](screenshots/13-home-tablet.webp) |
 
 ### 📱 Mobile (390 px)
 
 | Home | Home (full) | Products | About |
 |---|---|---|---|
-| ![Mobile home](screenshots/09-home-mobile.png) | ![Mobile home full](screenshots/10-home-mobile-full.png) | ![Mobile products](screenshots/11-products-mobile.png) | ![Mobile about](screenshots/12-about-mobile.png) |
+| ![Mobile home](screenshots/09-home-mobile.webp) | ![Mobile home full](screenshots/10-home-mobile-full.webp) | ![Mobile products](screenshots/11-products-mobile.webp) | ![Mobile about](screenshots/12-about-mobile.webp) |
 
 ## 🕹 How to Use
 
