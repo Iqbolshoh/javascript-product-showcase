@@ -58,7 +58,7 @@ src/
 
 ### 1. Clone project
 ```bash
-git clone https://github.com/Iqbolshoh/product-showcase-ui.git
+git clone https://github.com/Iqbolshoh/javascript-product-showcase.git
 
 🚀 Future Improvements
 🧊 Three.js real 3D product models
