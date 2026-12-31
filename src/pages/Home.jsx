@@ -3,9 +3,9 @@ import ProductCard from "../components/ProductCard";
 
 export default function Home() {
   return (
-    <div className="text-white px-10 py-10">
+    <div className="text-white px-5 sm:px-10 py-10">
 
-      <h1 className="text-5xl font-bold text-cyan-400">
+      <h1 className="text-4xl sm:text-5xl font-bold text-cyan-400">
         🧊 3D Product Universe
       </h1>
 

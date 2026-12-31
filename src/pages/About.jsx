@@ -1,6 +1,6 @@
 export default function About() {
   return (
-    <div className="text-white px-10 py-10">
+    <div className="text-white px-5 sm:px-10 py-10">
 
       <h1 className="text-4xl font-bold text-cyan-400">
         About 3D Shop

@@ -28,6 +28,8 @@ export default function ProductCard({ product }) {
         
         <img
           src={product.img}
+          alt={product.name}
+          loading="lazy"
           className="h-52 w-full object-cover rounded-xl mb-4"
         />
 
