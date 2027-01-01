@@ -1,4 +1,4 @@
-# 🧊 javascript-product-showcase
+# 🧊 react-product-showcase
 
 **3D Shop**: a dark product showcase where every product card tilts in 3D as your mouse moves over it. It is built with React 19, Tailwind CSS v4 and React Router.
 
@@ -69,8 +69,8 @@
 You need **Node.js 20.19+** (or 22.12+) and npm.
 
 ```bash
-git clone https://github.com/Iqbolshoh/javascript-product-showcase.git
-cd javascript-product-showcase
+git clone https://github.com/Iqbolshoh/react-product-showcase.git
+cd react-product-showcase
 npm install
 npm run dev
 ```
@@ -89,7 +89,7 @@ Then open the URL Vite prints (usually http://localhost:5173).
 ## 🗂 Structure
 
 ```
-javascript-product-showcase/
+react-product-showcase/
 ├── index.html              # HTML entry
 ├── vite.config.js          # Vite + React (React Compiler) + Tailwind plugins
 ├── eslint.config.js
